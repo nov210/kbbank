@@ -1,0 +1,946 @@
+/* =============================================
+   Font
+   ============================================= */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css');
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-7Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-1Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-display: swap;
+}
+
+/* =============================================
+   Reset
+   ============================================= */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  background: #ffffff;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+/* =============================================
+   Page Wrapper
+   ============================================= */
+.page-wrapper {
+  max-width: 1920px;
+  min-width: 1440px;
+  margin: 0 auto;
+}
+
+/* =============================================
+   Layout — yellow 667px + white 230px
+   ============================================= */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 897px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 667px;
+  background: #f8b500;
+  z-index: 0;
+}
+
+.hero__inner {
+  position: relative;
+  width: 1440px;
+  height: 897px;
+  margin: 0 auto;
+  z-index: 1;
+}
+
+/* =============================================
+   Background Logo Watermark
+   ============================================= */
+.hero__bg-logo {
+  position: absolute;
+  left: 597px;
+  top: -282px;
+  width: 2472px;
+  height: 2035px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero__bg-logo img {
+  width: 2183px;
+  height: 1615px;
+  transform: rotate(-12.06deg);
+  transform-origin: center center;
+}
+
+/* =============================================
+   Header Logo
+   ============================================= */
+.hero__header {
+  position: absolute;
+  left: 54px;
+  top: 78px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 1;
+}
+
+.header-star {
+  height: 26px;
+  width: auto;
+}
+
+.header-text {
+  width: 194px;
+  height: 32px;
+  object-fit: contain;
+}
+
+/* =============================================
+   Hero Title
+   ============================================= */
+.hero__title {
+  position: absolute;
+  left: 118px;
+  top: 192px;
+  font-family: 'Paperlogy', sans-serif;
+  font-weight: 800;
+  font-size: 68px;
+  line-height: 1.2;
+  letter-spacing: -0.68px;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.title-white {
+  color: #ffffff;
+}
+
+.title-dark {
+  color: #171720;
+}
+
+/* =============================================
+   Description Text
+   ============================================= */
+.hero__desc {
+  position: absolute;
+  left: 118px;
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.4;
+  color: #444444;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.hero__desc--1 {
+  top: 394px;
+}
+
+.hero__desc--2 {
+  top: 468px;
+}
+
+/* =============================================
+   Phone Mockups
+   ============================================= */
+.phones {
+  position: absolute;
+  inset: 0;
+}
+
+/* 노란 배경 영역(667px)에서 검은 폰 클립 */
+.yellow-clip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 667px;
+  overflow: hidden;
+}
+
+.phone {
+  position: absolute;
+}
+
+.phone img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.phone--dark {
+  left: 701px;
+  top: 330px;
+  width: 324px;
+  z-index: 2;
+}
+
+.phone--light {
+  right: 90px;
+  top: 147px;
+  left: auto;
+  width: 324px;
+  height: 657px;
+  z-index: 3;
+}
+
+.phone--light img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* =============================================
+   Project Info
+   ============================================= */
+.project-info {
+  position: absolute;
+  left: 118px;
+  top: 667px;
+  padding-top: 49px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1;
+}
+
+.project-info__heading {
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.4;
+  letter-spacing: -0.4px;
+  color: #444444;
+}
+
+.project-info__list {
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #777777;
+}
+
+.project-info__list li {
+  white-space: nowrap;
+}
+
+/* =============================================
+   Design Process Section
+   ============================================= */
+
+/* =============================================
+   Design Process Section
+   ============================================= */
+.process-section {
+  background: #f8f8fa;
+  width: 100%;
+  padding: 110px 0 120px;
+}
+
+.process-inner {
+  max-width: 1440px;
+  min-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.process-title {
+  font-family: 'Paperlogy', sans-serif;
+  font-weight: 800;
+  font-size: 54px;
+  line-height: 1.2;
+  letter-spacing: -0.54px;
+  color: #3c3c3c;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.process-desc {
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #777777;
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.process-cards {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.process-card {
+  background: #ffffff;
+  border: 1px solid #dfdfdf;
+  border-radius: 20px;
+  padding: 40px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.process-badge {
+  width: 54px;
+  height: 54px;
+  background: #ffbc03;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-family: 'Paperlogy', sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #444444;
+  text-align: center;
+}
+
+.process-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.process-card-title {
+  font-family: 'Paperlogy', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #444444;
+  white-space: nowrap;
+}
+
+.process-card-desc {
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #777777;
+  text-align: center;
+}
+
+/* =============================================
+   Promotion Design Section
+   ============================================= */
+.promo-section {
+  position: relative;
+  background: #fffcef;
+  width: 100%;
+  padding: 110px 0 0;
+  overflow: hidden;
+}
+
+.promo-inner {
+  max-width: 1440px;
+  min-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.promo-title {
+  font-family: 'Paperlogy', sans-serif;
+  font-weight: 800;
+  font-size: 54px;
+  line-height: 1.2;
+  letter-spacing: -0.54px;
+  color: #3c3c3c;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.promo-desc {
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: -0.36px;
+  color: #777777;
+  text-align: center;
+  margin-bottom: 44px;
+}
+
+.promo-tags {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 88px;
+}
+
+.promo-tag {
+  background: #ffc935;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: -0.32px;
+  color: #1d1c19;
+  white-space: nowrap;
+  box-shadow: 3px 4px 2px rgba(0, 0, 0, 0.15);
+}
+
+.promo-phones {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.promo-phone img:not(.promo-phone__frame) {
+  display: block;
+  width: 330px;
+  height: auto;
+}
+
+.promo-phone__frame {
+  display: block;
+  width: 340px;
+  height: 950px;
+  position: relative;
+  z-index: 1;
+}
+
+/* 가운데 폰 (스크롤) */
+.promo-phone--center {
+  position: relative;
+  width: 340px;
+  height: 1100px;
+  overflow: hidden;
+  clip-path: inset(0);
+  transform: translateZ(0);
+  flex-shrink: 0;
+}
+
+/* 스크롤 뷰포트: top:22px, left:20.5px, 319×1008 */
+.promo-phone__viewport {
+  position: absolute;
+  top: 19px;
+  left: 17.5px;
+  width: 271px;
+  height: 816px;
+  overflow: hidden;
+  clip-path: inset(0);
+  z-index: 2;
+}
+
+.promo-phone__scroll {
+  display: block;
+  width: 271px;
+  height: auto;
+  animation: phone-scroll 6s ease-in-out infinite;
+}
+
+@keyframes phone-scroll {
+  0%, 10% {
+    margin-top: 0;
+  }
+  45%, 55% {
+    margin-top: -1115px;
+  }
+  90%, 100% {
+    margin-top: 0;
+  }
+}
+
+/* 하단 노란 KB 별 장식 */
+.promo-bottom {
+  position: relative;
+  z-index: 0;
+  margin-top: -350px;
+  width: 100%;
+  height: 288px;
+  background: #f8b500;
+  overflow: hidden;
+}
+
+/* =============================================
+   UI Design 섹션
+   ============================================= */
+.ui-section {
+  background: #50463C;
+  width: 100%;
+  padding: 110px 0 160px;
+}
+
+.ui-inner {
+  max-width: 1440px;
+  min-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ui-title {
+  font-family: 'Paperlogy', sans-serif;
+  font-weight: 800;
+  font-size: 54px;
+  line-height: 1.2;
+  letter-spacing: -0.54px;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.ui-desc {
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: -0.36px;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+/* 서브 라벨 (노란 pill) */
+.ui-sub-label {
+  display: inline-flex;
+  align-items: center;
+  background: #ffc935;
+  border-radius: 10px;
+  padding: 10px 20px;
+  box-shadow: 3px 4px 2px rgba(0, 0, 0, 0.15);
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.6;
+  letter-spacing: -0.48px;
+  color: #1c1c1c;
+  margin-bottom: 30px;
+}
+
+/* 배너 서브섹션 */
+.ui-banner-section {
+  width: 100%;
+  margin-bottom: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ui-content-card {
+  width: 1250px;
+  min-height: 970px;
+  background: #3D3832;
+  border-radius: 50px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ui-banner-body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
+  padding: 0 100px;
+}
+
+/* 왼쪽 폰 목업 */
+.ui-phone-mock {
+  flex-shrink: 0;
+  width: 380px;
+}
+
+.ui-phone-mock img {
+  width: 380px;
+  height: auto;
+  display: block;
+}
+
+/* 화살표 wrapper: 폰 배너 위치에 맞춰 내려줌 */
+.ui-banner-arrow {
+  flex-shrink: 0;
+  align-self: flex-start;
+  margin-top: 175px;
+  width: 100px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* 화살표 선 */
+.ui-banner-arrow::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: #e63312;
+}
+
+/* 화살표 머리 */
+.ui-banner-arrow::after {
+  content: '';
+  position: absolute;
+  right: -1px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-left: 12px solid #e63312;
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+}
+
+/* 오른쪽 컬럼: 설명 + 배너 카드 */
+.ui-banner-right {
+  flex-shrink: 0;
+  width: 335px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+   margin-top: 40px;
+}
+
+/* 설명 문구 (•) */
+.ui-banner-bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ui-banner-bullets li {
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: -0.32px;
+  color: #ffffff;
+  padding-left: 14px;
+  position: relative;
+}
+
+.ui-banner-bullets li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #ffffff;
+}
+
+/* 배너 롤링 wrapper: 5개 높이만큼만 보이게 */
+.ui-banner-scroll-wrap {
+  width: 335px;
+  /* 7장 보이기: 7 × 72px + 6 × 8px gap = 552px */
+  height: 552px;
+  overflow: hidden;
+  position: relative;
+  
+}
+
+/* 내부 스크롤 strip (9+9 = 18장) */
+.ui-banner-scroll-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  /* 9장 총 높이: 9 × 72 + 8 × 8 = 648 + 64 = 712px */
+  animation: banner-roll 12s linear infinite;
+}
+
+@keyframes banner-roll {
+  0%   { transform: translateY(0); }
+  100% { transform: translateY(-712px); } /* 9장 × (72+8) = 720px */
+}
+
+/* 배너 카드 */
+.ui-banner-card {
+  width: 335px;
+  height: 72px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+
+.ui-banner-card img {
+  width: 335px;
+  height: 72px;
+  object-fit: cover;
+  display: block;
+}
+
+/* 아이콘 서브섹션 */
+.ui-icon-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 아이콘 카드 본문 레이아웃 (배너와 동일 구조) */
+.ui-icon-body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
+  padding: 0 100px;
+}
+
+/* 아이콘 섹션 폰 목업 */
+.ui-phone-mock--icon img {
+  width: 380px;
+  height: auto;
+  display: block;
+}
+
+/* 아이콘 섹션 화살표 (배너와 동일 스타일, margin-top만 다름) */
+.ui-icon-arrow {
+  flex-shrink: 0;
+  align-self: flex-start;
+  margin-top: 175px;
+  width: 80px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background: transparent;
+}
+
+.ui-icon-arrow::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: #e63312;
+}
+
+.ui-icon-arrow::after {
+  content: '';
+  position: absolute;
+  right: -1px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-left: 12px solid #e63312;
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+}
+
+/* 오른쪽: 설명 + 아이콘 그리드 (배너-right와 세로라인 맞춤) */
+.ui-icon-right {
+  flex-shrink: 0;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 60px;
+}
+
+/* 불릿 텍스트 한 줄 강제 */
+.ui-icon-right .ui-banner-bullets li {
+  white-space: nowrap;
+ 
+}
+
+/* 아이콘 그리드: 3열 × 5행 */
+.ui-icon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 17px;
+  width: 335px;
+  margin-top: 5px;
+}
+
+.ui-icon-item {
+  width: 110px;
+  height: 100px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+
+.ui-icon-item img {
+  width: 110px;
+  height: 100px;
+  object-fit: cover;
+  display: block;
+}
+
+/* 등장 애니메이션 */
+@keyframes iconReveal {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.ui-icon-grid.animated .ui-icon-item {
+  animation: iconReveal 0.4s ease forwards;
+}
+
+.ui-icon-grid.animated .ui-icon-item:nth-child(1)  { animation-delay: 0.00s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(2)  { animation-delay: 0.08s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(3)  { animation-delay: 0.16s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(4)  { animation-delay: 0.24s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(5)  { animation-delay: 0.32s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(6)  { animation-delay: 0.40s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(7)  { animation-delay: 0.48s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(8)  { animation-delay: 0.56s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(9)  { animation-delay: 0.64s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(10) { animation-delay: 0.72s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(11) { animation-delay: 0.80s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(12) { animation-delay: 0.88s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(13) { animation-delay: 0.96s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(14) { animation-delay: 1.04s; }
+.ui-icon-grid.animated .ui-icon-item:nth-child(15) { animation-delay: 1.12s; }
+
+/* =============================================
+   Scroll Reveal — 전체 페이지 공통
+   ============================================= */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.promo-bottom__star {
+  position: absolute;
+  right: 40px;
+  bottom: -140px;
+  font-size: 500px;
+  font-weight: 900;
+  color: rgba(255, 185, 0, 0.55);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  font-family: 'Paperlogy', sans-serif;
+}
+
+/* =============================================
+   Banner Design Section
+   ============================================= */
+.banner-section {
+  background: #f5f5f5;
+  width: 100%;
+  padding: 110px 0 120px;
+}
+
+.banner-inner {
+  max-width: 1440px;
+  min-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.banner-title {
+  font-family: 'Paperlogy', sans-serif;
+  font-weight: 800;
+  font-size: 54px;
+  line-height: 1.2;
+  letter-spacing: -0.54px;
+  color: #3c3c3c;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.banner-desc {
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: -0.36px;
+  color: #777777;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.banner-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+  width: 1205px;
+}
+
+.banner-row {
+  display: flex;
+  gap: 45px;
+  align-items: center;
+}
+
+.banner-item {
+  width: 580px;
+  height: 369px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.banner-item img {
+  width: 580px;
+  height: 369px;
+  object-fit: cover;
+  display: block;
+}
